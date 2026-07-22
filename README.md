@@ -86,9 +86,7 @@ While building this project, I practiced:
 
 ## 📷 Screenshots
 
-![](assets/Preview.png)
 ![](assets/preview2.png)
-![](assets/Preview.png)
 
 ---
 
