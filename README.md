@@ -8,7 +8,7 @@ A responsive Spotify-inspired web interface built using **HTML5** and **CSS3**. 
 
 ## 📸 Preview
 
-![Spotify Clone Preview](assets\Preview.png)
+![Spotify Clone Preview](assets/Preview.png)
 
 ---
 
@@ -86,8 +86,9 @@ While building this project, I practiced:
 
 ## 📷 Screenshots
 
-assets\Preview.png
-assets\preview2.png
+![](assets/Preview.png)
+![](assets/preview2.png)
+![](assets/Preview.png)
 
 ---
 
